@@ -6,23 +6,23 @@ class Myle < Formula
 
   on_macos do # one universal binary for both
     on_intel do
-      url "https://github.com/myleapp/api/releases/download/v0.4.0/myle-0.4.0-universal-apple-darwin.tar.gz"
-      sha256 "edee42f6996bbce3855fe365cec88b28ef673510ae1c07dff5256af648a8c81e"
+      url "https://github.com/myleapp/api/releases/download/v0.5.0/myle-0.5.0-universal-apple-darwin.tar.gz"
+      sha256 "bdaae0c31e2717611188e9fe1e16f0e66e502c9a409365461e867346c4f51c6f"
     end
     on_arm do
-      url "https://github.com/myleapp/api/releases/download/v0.4.0/myle-0.4.0-universal-apple-darwin.tar.gz"
-      sha256 "edee42f6996bbce3855fe365cec88b28ef673510ae1c07dff5256af648a8c81e"
+      url "https://github.com/myleapp/api/releases/download/v0.5.0/myle-0.5.0-universal-apple-darwin.tar.gz"
+      sha256 "bdaae0c31e2717611188e9fe1e16f0e66e502c9a409365461e867346c4f51c6f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/myleapp/api/releases/download/v0.4.0/myle-0.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a34fb6d3541568494b2e768f4b4e03a28066d4b759033e6cc076058e87e69718"
+      url "https://github.com/myleapp/api/releases/download/v0.5.0/myle-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8697adf9f8db065b0d23a10e37d7c264c9d17b97b45ab157e2c048d72487469d"
     end
     on_arm do
-      url "https://github.com/myleapp/api/releases/download/v0.4.0/myle-0.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1bf6e93b85a477203987dca122a54bf26f022a98272c840526cae654a68a361d"
+      url "https://github.com/myleapp/api/releases/download/v0.5.0/myle-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ebe52d28127d10d8fd1b3edb55e3c5ac51bf8a89424d292963bff8402f738dd8"
     end
   end
 
